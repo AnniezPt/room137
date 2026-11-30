@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ana Pérez Toledo | Room 137</title>
+  <meta name="description" content="Ana Pérez Toledo. Inteligencia artificial, estrategia, negocio digital y las lecturas de Room 137.">
+  <link rel="icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skiplink" href="#main">Ir al contenido</a>
+
+  <header class="header book-header">
+    <a href="index.html" class="brand" aria-label="Room 137 · Inicio">Room<span>137</span></a>
+    <nav class="topnav roomnav" aria-label="Principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#coleccion">Room 137</a>
+      <a class="pliego-nav" href="https://anniezpt.github.io/pliego-claro-web/">Pliego Claro <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main" class="book-home">
+
+    <section class="personal-intro" id="sobre-mi" aria-labelledby="home-title">
+      <div class="personal-intro-copy">
+        <p class="personal-kicker">Estrategia · Tecnología · Curiosidad</p>
+        <h1 id="home-title">Ana Pérez<br><em>Toledo.</em></h1>
+        <p class="personal-role">Inteligencia artificial, estrategia y negocio digital.</p>
+        <p class="personal-lead">Soy Annie. Trabajo en la intersección entre inteligencia artificial, marketing digital y comercio electrónico, con especial interés en la estrategia y el análisis de datos.</p>
+        <div class="personal-actions">
+          <a class="personal-primary" href="#proyectos">Conoce mis proyectos</a>
+          <a class="personal-secondary" href="https://www.linkedin.com/in/ana-p-283529295/">Conectar en LinkedIn</a>
+        </div>
+      </div>
+      <aside class="personal-note">
+        <img class="personal-photo" src="images/annie-foto-eae.webp" alt="Ana Pérez Toledo en un acto de EAE Business School" width="800" height="800">
+        <span>Mi forma de mirar</span>
+        <p>Explorar las preguntas que trae la tecnología y convertir las ideas en proyectos.</p>
+        <div>IA · ESTRATEGIA · APRENDIZAJE</div>
+      </aside>
+    </section>
+
+    <section class="personal-focus" aria-labelledby="focus-title">
+      <div class="personal-section-head">
+        <p>En qué me centro</p>
+        <h2 id="focus-title">Ideas que conectan.</h2>
+      </div>
+      <div class="focus-grid">
+        <article>
+          <h3>Inteligencia artificial</h3>
+          <p>Explorar herramientas, sus posibilidades y las preguntas que plantean para personas y organizaciones.</p>
+        </article>
+        <article>
+          <h3>Estrategia y datos</h3>
+          <p>Entender el contexto, analizar información y encontrar caminos para tomar decisiones.</p>
+        </article>
+        <article>
+          <h3>Marketing y negocio digital</h3>
+          <p>Conectar ideas, contenidos y experiencias con las personas a las que quieren llegar.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="personal-projects" id="proyectos" aria-labelledby="projects-title">
+      <div class="personal-section-head">
+        <p>Proyectos</p>
+        <h2 id="projects-title">Lo que estoy explorando.</h2>
+      </div>
+      <div class="personal-project-grid">
+        <article class="personal-project">
+          <span>Contratación pública</span>
+          <h3>Pliego Claro</h3>
+          <p>Un proyecto en desarrollo para ayudar a comprender las licitaciones y valorar oportunidades.</p>
+          <a href="https://anniezpt.github.io/pliego-claro-web/">Explorar Pliego Claro</a>
+        </article>
+        <article class="personal-project">
+          <span>Extremadura · Comunidad</span>
+          <h3>388 Pueblos</h3>
+          <p>Un proyecto digital para conectar y descubrir los pueblos de Extremadura.</p>
+          <a href="https://anniezpt.github.io/388-pueblos/">Explorar 388 Pueblos</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="personal-room-heading" aria-labelledby="room-title">
+      <p>Room 137 · La revista</p>
+      <h2 id="room-title">Una estantería<br><em>de ideas.</em></h2>
+      <p>Noticias y lecturas para explorar la inteligencia artificial, la tecnología, la actualidad y las licitaciones.</p>
+    </section>
+
+    <section class="book-library" id="coleccion" aria-label="Estantería de lecturas">
+      <div class="book-toolbar">
+        <span>UNA SELECCIÓN PARA EXPLORAR</span>
+        <span>DESLIZA PARA DESCUBRIR →</span>
+        <div class="book-controls">
+          <button type="button" id="estante-atras" aria-label="Ver portadas anteriores">←</button>
+          <button type="button" id="estante-adelante" aria-label="Ver más portadas">→</button>
+        </div>
+      </div>
+      <div class="book-shelf" id="estante"></div>
+      <div class="book-filters" id="categorias" role="group" aria-label="Filtrar lecturas por categoría">
+        <button type="button" data-tema="" aria-pressed="true">Todas</button>
+        <button type="button" data-tema="inteligencia-artificial" aria-pressed="false">Inteligencia artificial</button>
+        <button type="button" data-tema="tecnologia" aria-pressed="false">Tecnología</button>
+        <button type="button" data-tema="actualidad" aria-pressed="false">Actualidad</button>
+        <button type="button" data-tema="licitaciones-publicas" aria-pressed="false">Licitaciones</button>
+        <button type="button" data-tema="marketing-negocio" aria-pressed="false">Marketing y negocio</button>
+      </div>
+    </section>
+
+    <section id="noticias" class="book-news wrap" aria-labelledby="news-title">
+      <div class="sectionintro">
+        <p class="eyebrow">TODAS LAS LECTURAS</p>
+        <h2 id="news-title">Últimas noticias.</h2>
+        <p>Busca y descubre todas las noticias de Room 137.</p>
+      </div>
+      <div class="feedbar">
+        <span id="contador-titulo">Noticias recientes <small id="contador">0</small></span>
+        <label class="searchbox">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg>
+          <input type="search" id="buscador" aria-label="Buscar noticias" placeholder="Buscar una noticia…">
+        </label>
+      </div>
+      <div id="lista-noticias"></div>
+    </section>
+
+    <div class="book-footer wrap" id="pie"></div>
+  </main>
+
+  <script src="js/comun.js"></script>
+  <script src="js/articulos.js"></script>
+  <script src="js/portada.js"></script>
+</body>
+</html>
